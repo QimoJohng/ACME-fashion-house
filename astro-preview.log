@@ -1,0 +1,10 @@
+
+> portfolio@0.0.1 preview
+> astro preview --host 0.0.0.0 --port 4321
+
+
+ astro  v5.13.3 ready in 9 ms
+
+┃ Local    http://localhost:4321/
+┃ Network  http://172.30.0.2:4321/
+
